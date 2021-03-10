@@ -25,7 +25,7 @@ Setting the theme for the terminal emulator. For now, it does not change the col
 
 ### ui
 - quickest_press: how long does the user need to touch to make it a press, default 1000
-- max_tabs: till we add #106 we limit the number of tabs, default 3
+- max_tabs: till we add [#106](/tuzig/terminal7/issues/106) the number of tabs is limited, default 3
 - cut_min_distance: what's the shortest cut, in pixels, default 80
 - cut_min_speed: what's the minimum speed for a cut gesture, default 2.5
 - pinch_max_y_velocity: used to prevent two fingers scrolling from pinching, default 0.1
