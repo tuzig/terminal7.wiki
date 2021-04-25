@@ -29,3 +29,7 @@ Setting the theme for the terminal emulator. For now, it does not change the col
 - cut_min_distance: what's the shortest cut, in pixels, default 80
 - cut_min_speed: what's the minimum speed for a cut gesture, default 2.5
 - pinch_max_y_velocity: used to prevent two fingers scrolling from pinching, default 0.1
+
+### peerbook
+- email: the user's email
+- peer_name: optional, name of the peer
