@@ -22,6 +22,7 @@ Setting the theme for the terminal emulator. For now, it does not change the col
 - timeout: how long to wait for a control message ack, default 3000
 - retries: control message max retries, default 3
 - ice_server: the url of the ice_server to use
+- peerbook: PeerBook's hostname, defaults to "api.peerbook.io"
 
 ### ui
 - quickest_press: how long does the user need to touch to make it a press, default 1000
